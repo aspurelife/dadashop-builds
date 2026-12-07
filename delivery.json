@@ -1,0 +1,10 @@
+{
+    "app":  "delivery",
+    "versionCode":  16,
+    "versionName":  "3.6",
+    "url":  "https://api.dadashop.dpdns.org/api/app-update/delivery/download",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.6/delivery.apk",
+    "size":  27694226,
+    "notes":  "Update system added (in-app update card).",
+    "builtAt":  "2026-12-07 08:18"
+}
