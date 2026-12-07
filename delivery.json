@@ -1,10 +1,10 @@
 {
     "app":  "delivery",
-    "versionCode":  17,
-    "versionName":  "3.7",
-    "url":  "https://api.dadashop.dpdns.org/api/app-update/delivery/download",
-    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.7/delivery.apk",
-    "size":  27695270,
-    "notes":  "Update check: GitHub first, shop PC fallback.",
-    "builtAt":  "2026-12-07 08:42"
+    "versionCode":  18,
+    "versionName":  "3.8",
+    "url":  "https://api.dadashop.dpdns.org/delivery.apk?v=18",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.8/delivery.apk",
+    "size":  27696418,
+    "notes":  "Update card shows the download server (Remote Server / PC Server).",
+    "builtAt":  "2026-12-07 09:40"
 }
