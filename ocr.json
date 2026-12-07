@@ -1,0 +1,10 @@
+{
+    "app":  "ocr",
+    "versionCode":  3,
+    "versionName":  "1.1.1",
+    "url":  "https://api.dadashop.dpdns.org/api/app-update/ocr/download",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/ocr-v1.1.1/ocr.apk",
+    "size":  25084911,
+    "notes":  "Update system added (in-app update card).",
+    "builtAt":  "2026-12-07 08:20"
+}
