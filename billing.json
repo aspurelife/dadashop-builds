@@ -1,10 +1,10 @@
 {
     "app":  "billing",
-    "versionCode":  21,
-    "versionName":  "5.4",
-    "url":  "https://api.dadashop.dpdns.org/billing.apk?v=21",
-    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/billing-v5.4/billing.apk",
-    "size":  28139280,
-    "notes":  "Update card shows the download server (Remote Server / PC Server).",
-    "builtAt":  "2026-12-07 09:43"
+    "versionCode":  22,
+    "versionName":  "5.5",
+    "url":  "https://api.dadashop.dpdns.org/billing.apk?v=22",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/billing-v5.5/billing.apk",
+    "size":  28139892,
+    "notes":  "WhatsApp PDF share, ledger bill action bar, status dot, Update app option",
+    "builtAt":  "2026-12-07 10:49"
 }
