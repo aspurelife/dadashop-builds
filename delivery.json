@@ -1,10 +1,10 @@
 {
     "app":  "delivery",
-    "versionCode":  20,
-    "versionName":  "3.10",
-    "url":  "https://api.dadashop.dpdns.org/delivery.apk?v=20",
-    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.10/delivery.apk",
-    "size":  27697354,
-    "notes":  "Stacked bill actions, top-left menu with Update, status dot, WhatsApp PDF share",
-    "builtAt":  "2026-12-07 10:52"
+    "versionCode":  21,
+    "versionName":  "3.11",
+    "url":  "https://api.dadashop.dpdns.org/delivery.apk?v=21",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.11/delivery.apk",
+    "size":  27697402,
+    "notes":  "Estimate print without account: no party-ledger Due/Balance/Final box",
+    "builtAt":  "2026-12-07 23:11"
 }
