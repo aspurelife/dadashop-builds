@@ -1,10 +1,10 @@
 {
     "app":  "delivery",
-    "versionCode":  28,
-    "versionName":  "3.18",
-    "url":  "https://api.dadashop.dpdns.org/delivery.apk?v=28",
-    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.18/delivery.apk",
-    "size":  27733882,
+    "versionCode":  29,
+    "versionName":  "3.19",
+    "url":  "https://api.dadashop.dpdns.org/delivery.apk?v=29",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/delivery-v3.19/delivery.apk",
+    "size":  27047280,
     "notes":  "",
-    "builtAt":  "2026-12-14 22:03"
+    "builtAt":  "2026-12-15 23:39"
 }
