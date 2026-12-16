@@ -1,10 +1,10 @@
 {
     "app":  "ocr",
-    "versionCode":  11,
-    "versionName":  "1.1.9",
-    "url":  "https://api.dadashop.dpdns.org/ocr.apk?v=11",
-    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/ocr-v1.1.9/ocr.apk",
-    "size":  25127103,
+    "versionCode":  12,
+    "versionName":  "1.1.10",
+    "url":  "https://api.dadashop.dpdns.org/ocr.apk?v=12",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/ocr-v1.1.10/ocr.apk",
+    "size":  25132591,
     "notes":  "",
-    "builtAt":  "2026-12-10 21:02"
+    "builtAt":  "2026-12-16 07:19"
 }
