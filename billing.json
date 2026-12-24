@@ -1,10 +1,10 @@
 {
     "app":  "billing",
-    "versionCode":  64,
-    "versionName":  "5.47",
-    "url":  "https://api.dadashop.dpdns.org/billing.apk?v=64",
-    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/billing-v5.47/billing.apk",
-    "size":  28056142,
+    "versionCode":  66,
+    "versionName":  "5.49",
+    "url":  "https://api.dadashop.dpdns.org/billing.apk?v=66",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/billing-v5.49/billing.apk",
+    "size":  28056158,
     "notes":  "",
-    "builtAt":  "2026-12-24 15:12"
+    "builtAt":  "2026-12-24 16:56"
 }
