@@ -1,0 +1,10 @@
+{
+    "app":  "pharma",
+    "versionCode":  2,
+    "versionName":  "1.0.1",
+    "url":  "https://api.dadashop.dpdns.org/pharma.apk?v=2",
+    "mirror":  "https://github.com/aspurelife/dadashop-builds/releases/download/pharma-v1.0.1/pharma.apk",
+    "size":  78998910,
+    "notes":  "",
+    "builtAt":  "2026-12-24 08:20"
+}
